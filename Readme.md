@@ -89,3 +89,7 @@ DIVIDE(
 
 ## Author
 Jahnavi Mavilla
+
+## Dashboard Preview
+
+![Online Retail Sales Dashboard](dashboard_image.jpeg)
